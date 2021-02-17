@@ -7,4 +7,4 @@ once anaconda is installed, open the cmd terminal and type the following:
 conda install -c conda-forge opencv (install opencv)
 conda install -c conda-forge h5py (install hdf5 lib)
 
-
+you can now open Spyder and run the code!
